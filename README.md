@@ -1,6 +1,6 @@
 🎬 Shrek Send Script
 
-O que é?
+🤔 O que é?
 
 Script para mandar mensagens automáticas para golpista e caloteiro no WhatsApp Web e Instagram Direct. Envia em lote, linha por linha, rápido e sem digitação manual.
 
